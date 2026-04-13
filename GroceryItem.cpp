@@ -1,6 +1,7 @@
 //GroceryItem.cpp
 #include "GroceryItem.h"
 
+//Constructors using setters to edit values
 GroceryItem::GroceryItem() {
 	setName("");
 	setPrice(0.0);
@@ -12,6 +13,7 @@ GroceryItem::GroceryItem(string name, double price, int quantity) {
 	setQuantity(quantity);
 }
 
+//Setters
 void GroceryItem::setName(string name) {
 	this->name = name;
 }
@@ -22,6 +24,7 @@ void GroceryItem::setQuantity(int quantity) {
 	this->quantity = quantity;
 }
 
+//Getters
 string GroceryItem::getName() {
 	return name;
 }

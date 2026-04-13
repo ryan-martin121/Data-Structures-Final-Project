@@ -5,9 +5,11 @@
 
 class Produce : public GroceryItem {
 	public:
+		//Construtors
 		Produce();
 		Produce(string name, double price, int quantity);
 		
+		//toString for ease of printing and polymorphism
 		string toString() override;
 };
 

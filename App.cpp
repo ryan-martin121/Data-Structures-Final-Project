@@ -5,7 +5,9 @@
 #include "Meat.h"
 #include "HashTable.h"
 
+//Determine item subclass
 int groceryCategory() {
+	//Menu variables
 	int choice = 0;
 	bool validChoice;
 	
@@ -33,6 +35,7 @@ int groceryCategory() {
 int main() {
 	//Hash table variable
 	HashTable table;
+	
 	//Class attribute variables
 	string name;
 	double price;
@@ -98,25 +101,25 @@ int main() {
 					
 					//Create the item using the correct constructor
 					switch (category) {
-						case 1:
+						case 1: //Frozen
 							{
 								GroceryItem* f = new Frozen(name, price, quantity);
 								table.insertItem(name, f);
 								break;
 							}
-						case 2:
+						case 2: //Produce
 							{
 								GroceryItem* p = new Produce(name, price, quantity);
 								table.insertItem(name, p);
 								break;
 							}
-						case 3:
+						case 3: //Bakery
 							{
 								GroceryItem* b = new Bakery(name, price, quantity);
 								table.insertItem(name, b);
 								break;
 							}
-						case 4:
+						case 4: //Meat
 							{
 								GroceryItem* m = new Meat(name, price, quantity);
 								table.insertItem(name, m);
@@ -156,6 +159,7 @@ int main() {
 				}
 			case 4: //Display all items
 				{
+					//Choose between displaying the hash table or the sorted list
 					while (choice != 1 || choice != 2) {
 						cout<<"Please choose from the following options:\n"
 						<<"1. Display hash table.\n"
@@ -184,7 +188,7 @@ int main() {
 					}
 					break;
 				}
-			case 5:
+			case 5: //Exit
 				{
 					cout<<"Thank you for using the grocery database."<<endl;
 					break;

@@ -14,13 +14,16 @@ class GroceryItem {
 		//Public next pointer for iteration
 		GroceryItem* next;
 		
+		//Constructors
 		GroceryItem();
 		GroceryItem(string name, double price, int quantity);
 		
+		//Setters
 		void setName(string name);
 		void setPrice(double price);
 		void setQuantity(int quantity);
 		
+		//Getters
 		string getName();
 		double getPrice();
 		int getQuantity();
